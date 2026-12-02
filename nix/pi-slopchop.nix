@@ -24,7 +24,6 @@ in
         patches = [
           ../patches/infer-review-repo-from-session-files.patch
           ../patches/default-side-by-side-wrapped-diff.patch
-          ../patches/pi-tui-peer-dependency.patch
         ];
         nodejs = pkgs.nodejs_22;
         npmPruneFlags = [ "--omit=peer" ];
